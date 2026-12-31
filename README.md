@@ -12,7 +12,3 @@ https://nathykah.github.io/cloudinary/
 - Les images sont présentées avec une courte légende et ne sont pas cliquables.
 - Mise en page responsive pour mobile, tablette et ordinateur.
 - HTML et CSS natifs : aucune dépendance ni compilation nécessaires.
-
-## Aperçu local
-
-Ouvrir `index.html` dans un navigateur. Les images nécessitent une connexion Internet, car elles sont hébergées sur Cloudinary.
