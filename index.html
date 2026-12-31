@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111116">
+  <meta name="description" content="Une galerie élégante de styles et de textures.">
+  <title>Galerie — Styles & textures</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #111116;
+      color: #f7f3ef;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -18%, rgb(167 112 108 / 19%), transparent 52%),
+        #111116;
+    }
+
+    main {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: clamp(64px, 11vw, 124px) 0 72px;
+    }
+
+    .intro {
+      max-width: 650px;
+      margin: 0 auto 54px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: #d7aaa2;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      font-weight: 400;
+      letter-spacing: -0.055em;
+      line-height: 1.03;
+    }
+
+    .description {
+      max-width: 440px;
+      margin: 20px auto 0;
+      color: #aaa5a5;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      overflow: hidden;
+      border: 1px solid rgb(255 255 255 / 9%);
+      border-radius: 18px;
+      background: #1b1a20;
+      box-shadow: 0 18px 45px rgb(0 0 0 / 20%);
+      transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgb(215 170 162 / 48%);
+      box-shadow: 0 24px 55px rgb(0 0 0 / 34%);
+    }
+
+    .card a {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .card a:focus-visible {
+      outline: 3px solid #d7aaa2;
+      outline-offset: -3px;
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      background: #29262b;
+      transition: transform 350ms ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.025);
+    }
+
+    .caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 18px 19px;
+    }
+
+    .caption span {
+      color: #eee8e4;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+    }
+
+    .caption small {
+      color: #a59da0;
+      font-size: 0.7rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #777277;
+      font-size: 0.78rem;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: min(620px, calc(100% - 36px));
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .intro {
+        margin-bottom: 36px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .card img {
+        aspect-ratio: 4 / 4.5;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <p class="eyebrow">La collection</p>
+      <h1>Styles &amp; textures</h1>
+      <p class="description">Une sélection de silhouettes et de textures, pensée pour inspirer votre prochain look.</p>
+    </header>
+
+    <section class="gallery" aria-label="Galerie d’images">
+      <article class="card">
+        <a href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713591/download_3.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713591/download_3.jpg" alt="Style de cheveux, première sélection" loading="lazy">
+          <div class="caption">
+            <span>Silhouette 01</span>
+            <small>Découvrir ↗</small>
+          </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713568/download_2.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713568/download_2.jpg" alt="Style de cheveux, deuxième sélection" loading="lazy">
+          <div class="caption">
+            <span>Silhouette 02</span>
+            <small>Découvrir ↗</small>
+          </div>
+        </a>
+      </article>
+
+      <article class="card">
+        <a href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713246/Perruque_Bob_Sans_Colle_Densit%C3%A9_180_en_Cheveux_Humains_Br%C3%A9siliens_Ondul%C3%A9s_Body_Wave_Fermeture_Dentelle_HD_4x4_5x5_Pr%C3%A9-coup%C3%A9e_Pr%C3%A9-%C3%A9pil%C3%A9e_Ligne_Naturelle_Pr%C3%AAte_%C3%A0_Porter_pour_Femme.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713246/Perruque_Bob_Sans_Colle_Densit%C3%A9_180_en_Cheveux_Humains_Br%C3%A9siliens_Ondul%C3%A9s_Body_Wave_Fermeture_Dentelle_HD_4x4_5x5_Pr%C3%A9-coup%C3%A9e_Pr%C3%A9-%C3%A9pil%C3%A9e_Ligne_Naturelle_Pr%C3%AAte_%C3%A0_Porter_pour_Femme.jpg" alt="Perruque bob ondulée, troisième sélection" loading="lazy">
+          <div class="caption">
+            <span>Silhouette 03</span>
+            <small>Découvrir ↗</small>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <footer>Une galerie à explorer, image par image.</footer>
+  </main>
+</body>
+</html>
