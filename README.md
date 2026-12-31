@@ -1,6 +1,6 @@
 # Cloudinary — Galerie d’images
 
-Une galerie web statique, moderne et responsive, qui présente trois images hébergées sur **Cloudinary**. Le site utilise directement les URL `res.cloudinary.com` pour afficher les images et les ouvrir dans leur version originale.
+Une galerie web statique, moderne et responsive, qui présente trois images hébergées sur **Cloudinary**. Le site utilise les URL `res.cloudinary.com` pour afficher les images.
 
 ## Site en ligne
 
@@ -9,7 +9,7 @@ https://nathykah.github.io/cloudinary/
 ## Fonctionnalités
 
 - Trois images servies par Cloudinary.
-- Chaque image et son lien « Ouvrir sur Cloudinary » ouvrent directement le fichier dans un nouvel onglet.
+- Les images sont présentées avec une courte légende et ne sont pas cliquables.
 - Mise en page responsive pour mobile, tablette et ordinateur.
 - HTML et CSS natifs : aucune dépendance ni compilation nécessaires.
 

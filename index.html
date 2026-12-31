@@ -90,17 +90,6 @@
       box-shadow: 0 24px 55px rgb(0 0 0 / 34%);
     }
 
-    .card {
-      display: block;
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .card:focus-visible {
-      outline: 3px solid #d7aaa2;
-      outline-offset: -3px;
-    }
-
     .card figure {
       margin: 0;
     }
@@ -138,20 +127,6 @@
       letter-spacing: 0.13em;
       text-transform: uppercase;
       white-space: nowrap;
-    }
-
-    .open-link {
-      color: #e2b9b0 !important;
-      font-size: 0.72rem;
-      font-weight: 650;
-      letter-spacing: 0.04em;
-      white-space: nowrap;
-    }
-
-    .open-link:hover {
-      color: #fff !important;
-      text-decoration: underline !important;
-      text-underline-offset: 3px;
     }
 
     footer {
@@ -202,39 +177,36 @@
     <header class="intro">
       <p class="eyebrow">Cloudinary · La collection</p>
       <h1>Styles &amp; textures</h1>
-      <p class="description">Une sélection de silhouettes et de textures hébergées sur Cloudinary. Cliquez sur une image pour l’ouvrir directement.</p>
+      <p class="description">Une sélection de silhouettes et de textures hébergées sur Cloudinary.</p>
     </header>
 
     <section class="gallery" aria-label="Galerie d’images">
-      <a class="card" href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713591/download_3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la première image sur Cloudinary">
+      <article class="card">
         <figure>
           <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713591/download_3.jpg" alt="Style de cheveux, première sélection" loading="lazy">
           <figcaption class="caption">
             <span>Look — sélection 01</span>
-            <small class="open-link">Ouvrir sur Cloudinary ↗</small>
           </figcaption>
         </figure>
-      </a>
+      </article>
 
-      <a class="card" href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713568/download_2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la deuxième image sur Cloudinary">
+      <article class="card">
         <figure>
           <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713568/download_2.jpg" alt="Style de cheveux, deuxième sélection" loading="lazy">
           <figcaption class="caption">
             <span>Look — sélection 02</span>
-            <small class="open-link">Ouvrir sur Cloudinary ↗</small>
           </figcaption>
         </figure>
-      </a>
+      </article>
 
-      <a class="card" href="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713246/Perruque_Bob_Sans_Colle_Densit%C3%A9_180_en_Cheveux_Humains_Br%C3%A9siliens_Ondul%C3%A9s_Body_Wave_Fermeture_Dentelle_HD_4x4_5x5_Pr%C3%A9-coup%C3%A9e_Pr%C3%A9-%C3%A9pil%C3%A9e_Ligne_Naturelle_Pr%C3%AAte_%C3%A0_Porter_pour_Femme.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la troisième image sur Cloudinary">
+      <article class="card">
         <figure>
           <img src="https://res.cloudinary.com/ysm9imqa/image/upload/v1798713246/Perruque_Bob_Sans_Colle_Densit%C3%A9_180_en_Cheveux_Humains_Br%C3%A9siliens_Ondul%C3%A9s_Body_Wave_Fermeture_Dentelle_HD_4x4_5x5_Pr%C3%A9-coup%C3%A9e_Pr%C3%A9-%C3%A9pil%C3%A9e_Ligne_Naturelle_Pr%C3%AAte_%C3%A0_Porter_pour_Femme.jpg" alt="Perruque bob ondulée, troisième sélection" loading="lazy">
           <figcaption class="caption">
             <span>Bob brésilien ondulé</span>
-            <small class="open-link">Ouvrir sur Cloudinary ↗</small>
           </figcaption>
         </figure>
-      </a>
+      </article>
     </section>
 
     <footer>Galerie d’images hébergées sur Cloudinary.</footer>
